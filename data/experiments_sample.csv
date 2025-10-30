@@ -1,0 +1,9 @@
+experiment_id,experiment_name,start_date,end_date,hypothesis,status,primary_metric,impact_score
+exp_001,Photo Upload Optimization,2024-01-08,2024-01-15,Reducing image processing overhead will decrease crash rate,completed,crash_rate,0.05
+exp_002,Checkout Flow Redesign,2024-01-10,2024-01-17,Simplifying checkout steps will increase completion rate,completed,checkout_completion_rate,0.08
+exp_003,Search Algorithm Update,2024-01-12,2024-01-19,Improving relevance algorithm will increase search success,completed,search_success_rate,0.06
+exp_004,Notification Preferences,2024-01-15,2024-01-22,Adding customization options will reduce user complaints,active,user_satisfaction,0.04
+exp_005,Dark Mode Enhancement,2024-01-14,2024-01-21,Enhanced dark mode will improve user engagement,completed,session_duration,0.03
+exp_006,Password Reset Fix,2024-01-16,2024-01-23,Fixing email delivery will reduce support tickets,active,support_ticket_volume,0.07
+exp_007,Mobile Performance Optimization,2024-01-18,2024-01-25,Optimizing memory usage will decrease Android crashes,planned,crash_rate,0.05
+

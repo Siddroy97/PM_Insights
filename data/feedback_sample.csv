@@ -1,0 +1,22 @@
+id,timestamp,user_id,feedback_text,sentiment,source
+1,2024-01-15 10:23:45,user_123,The mobile app crashes frequently when I try to upload photos,I can barely use it anymore,1,mobile_app
+2,2024-01-15 11:45:12,user_456,Love the new dark mode feature! The interface looks so much better now,5,mobile_app
+3,2024-01-16 08:30:00,user_789,The search function doesn't work properly. I can never find what I'm looking for,2,web_app
+4,2024-01-16 09:15:33,user_234,Great update! The performance improvements are noticeable, especially page load times,5,web_app
+5,2024-01-16 14:20:11,user_567,Too many notifications. I get bombarded with messages every hour,2,mobile_app
+6,2024-01-17 09:45:22,user_890,The checkout process is confusing. I had to abandon my cart three times before completing purchase,1,web_app
+7,2024-01-17 10:30:44,user_345,Photo upload is slow and crashes the app on older devices,2,mobile_app
+8,2024-01-17 15:12:33,user_678,Excellent customer support team! They resolved my issue in minutes,5,email
+9,2024-01-18 08:22:15,user_901,Can't log in with my password. The forgot password feature doesn't send emails,1,web_app
+10,2024-01-18 11:33:47,user_234,Love the photo filters! The new vintage collection is amazing,5,mobile_app
+11,2024-01-18 16:45:12,user_567,Too many unnecessary notifications about features I don't care about,2,mobile_app
+12,2024-01-19 09:12:33,user_890,Checkout took forever. The payment gateway timed out twice,1,web_app
+13,2024-01-19 10:45:22,user_345,The app keeps crashing when I upload photos. Happens every single time,1,mobile_app
+14,2024-01-19 14:33:11,user_678,Search results are irrelevant. Typed in one thing and got completely different results,2,web_app
+15,2024-01-20 08:15:44,user_901,Password reset emails never arrive. Had to create a new account to access the service,1,email
+16,2024-01-20 12:45:33,user_123,The dark mode is perfect for late-night browsing,5,web_app
+17,2024-01-21 09:30:22,user_456,Photo upload crashes on Android devices. Works fine on iOS though,1,mobile_app
+18,2024-01-21 13:22:15,user_789,Notifications are overwhelming. Would love an option to customize frequency,3,web_app
+19,2024-01-22 08:45:33,user_234,Checkout process needs simplification. Too many steps to complete purchase,2,web_app
+20,2024-01-22 15:30:22,user_567,The app freezes when uploading photos. Very frustrating experience,1,mobile_app
+

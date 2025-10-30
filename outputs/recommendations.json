@@ -1,0 +1,27 @@
+{
+  "generated_at": "2025-10-30T14:36:51.096180",
+  "total_recommendations": 3,
+  "recommendations": [
+    {
+      "theme": "Can Barely Issues",
+      "frequency": 1,
+      "impact_metric": 50.0,
+      "recommendation": "Critical priority: Review and optimize can barely issues based on user feedback patterns. 1 feedback items indicate this area requires attention to improve overall satisfaction.",
+      "suggested_experiment": "Explore Can Barely Issues"
+    },
+    {
+      "theme": " Issues",
+      "frequency": 18,
+      "impact_metric": 50.0,
+      "recommendation": "Review and optimize  issues based on user feedback patterns. 18 feedback items indicate this area requires attention to improve overall satisfaction.",
+      "suggested_experiment": "Explore  Issues"
+    },
+    {
+      "theme": "Performance and Speed Concerns",
+      "frequency": 1,
+      "impact_metric": 82.77,
+      "recommendation": "Review and optimize performance and speed concerns based on user feedback patterns. 1 feedback items indicate this area requires attention to improve overall satisfaction.",
+      "suggested_experiment": "Mobile Performance Optimization"
+    }
+  ]
+}
